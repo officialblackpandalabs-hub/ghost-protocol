@@ -1,15 +1,15 @@
 timestamp_utc,channel,station,sequence,status,payload,note
-2024-05-27T19:09:12Z,RX-04,SLACKWATER,14,ACK,,duplicate export retained
-2024-05-27T19:12:48Z,RX-04,FOG-3,05,ACK,,clock drift +00:04:00
+2024-05-27T19:09:12Z,RX-04,SLACKWATER,14,ACK,meridian_replay_14,duplicate export retained
+2024-05-27T19:12:48Z,RX-04,FOG-3,05,ACK,fog3_clock_drift_four,clock drift +00:04:00
 2024-05-27T19:14:03Z,RX-04,SLACKWATER,17,ACK,xyzpandaishappyletsgoooooooooooooooo,first acknowledgement after corrected M-17 time
-2024-05-27T19:14:03Z,RX-04,SLACKWATER,17,ACK,xyzpandaishappyletsgoooooooooooooooo,replayed by dashboard cache
-2024-05-27T19:14:05Z,RX-04,FOG-3,18,ACK,,decoy: clock not corrected
-2024-05-27T19:15:21Z,RX-04,LOWTIDE,22,ACK,,late arrival
+2024-05-27T19:14:03Z,RX-04,SLACKWATER,17,ACK,dashboard_cache_replay_17,replayed by dashboard cache
+2024-05-27T19:14:05Z,RX-04,FOG-3,18,ACK,fog3_simulation_18,decoy: clock not corrected
+2024-05-27T19:15:21Z,RX-04,LOWTIDE,22,ACK,lowtide_late_ack_22,late arrival
 2024-05-27T19:16:10Z,RX-04,SLACKWATER,18,NACK,,stale route label
-2024-05-27T19:18:00Z,RX-04,FOG-3,19,ACK,,maintenance simulation
-2024-05-27T19:20:44Z,RX-04,LOWTIDE,23,ACK,,decoy: wrong sequence
-2024-05-27T19:22:01Z,RX-04,SLACKWATER,20,ACK,,window tail
-2024-05-27T19:24:16Z,RX-04,FOG-3,21,ACK,,duplicate
-2024-05-27T19:26:39Z,RX-04,LOWTIDE,24,ACK,,export normalized
-2024-05-27T19:28:02Z,RX-04,SLACKWATER,21,ACK,,window tail
-2024-05-27T19:31:10Z,RX-04,LOWTIDE,25,ACK,,outside window
+2024-05-27T19:18:00Z,RX-04,FOG-3,19,ACK,fog3_maintenance_19,maintenance simulation
+2024-05-27T19:20:44Z,RX-04,LOWTIDE,23,ACK,lowtide_wrong_sequence_23,decoy: wrong sequence
+2024-05-27T19:22:01Z,RX-04,SLACKWATER,20,ACK,slackwater_window_tail_20,window tail
+2024-05-27T19:24:16Z,RX-04,FOG-3,21,ACK,fog3_duplicate_21,duplicate
+2024-05-27T19:26:39Z,RX-04,LOWTIDE,24,ACK,lowtide_normalized_24,export normalized
+2024-05-27T19:28:02Z,RX-04,SLACKWATER,21,ACK,slackwater_window_tail_21,window tail
+2024-05-27T19:31:10Z,RX-04,LOWTIDE,25,ACK,lowtide_after_window_25,outside window
