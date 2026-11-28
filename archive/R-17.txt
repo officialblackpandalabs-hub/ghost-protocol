@@ -1,0 +1,8 @@
+R-17 / route note / draft 3
+
+Record key: 17A4C09E
+Station label: SLACKWATER
+Ordering rule: use the first ACK after corrected M-17 time within the stated UTC window. Replay rows do not supersede the first occurrence.
+Answer construction: wrap the exact selected RX-04 payload as bpl{payload}.
+
+This is a fictional puzzle artifact.
